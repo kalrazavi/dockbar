@@ -1,0 +1,1 @@
+A small copy of the Mac's Dock for your second screen, plus a lock that keeps the real Dock on the main one.
