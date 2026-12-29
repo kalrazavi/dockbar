@@ -1,4 +1,4 @@
-# DockBar
+# DockBar: the Mac Dock on a second monitor
 
 Copyright (c) 2026 Ali Razavi. All rights reserved. Owned and controlled solely by Ali Razavi. Terms: see LICENSE.
 
@@ -57,6 +57,10 @@ launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/local.dockbar.plist; rm ~/
 ## How it was made
 
 I decided what it should do and tested it on my desk, side by side with the real Dock. AI assistants did the rest: Claude Fable planned it and Claude Opus wrote the code.
+
+## About the author
+
+Built by **Ali Razavi**, an AI implementation and customer success specialist working with voice AI and AI agents. More of my apps are on [my GitHub profile](https://github.com/kalrazavi), and you can find me on [LinkedIn](https://www.linkedin.com/in/ali-razavi-k/).
 
 ## Changelog
 
